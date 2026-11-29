@@ -1,0 +1,35 @@
+<article class="pub-card" data-type="{{ pub.type }}" data-year="{{ pub.year }}" data-search="{{ pub.title | strip_html | downcase | escape }} {{ pub.authors | strip_html | downcase | escape }} {{ pub.venue | downcase | escape }}">
+  <div class="pub-meta">
+    <span class="pub-badge pub-badge--{{ pub.type }}">{{ pub.venue_short }}</span>
+    <span class="pub-year">{{ pub.year }}</span>
+  </div>
+  <h3 class="pub-title">{{ pub.title }}</h3>
+  <p class="pub-authors">{{ pub.authors }}</p>
+  <p class="pub-venue">{{ pub.venue }}</p>
+  {%- if pub.summary -%}
+  <p class="pub-summary">{{ pub.summary }}</p>
+  {%- endif -%}
+  <div class="pub-actions">
+    {%- if pub.paper_url -%}
+      <a class="action-pill" href="{{ pub.paper_url }}" target="_blank" rel="noopener">Paper / DOI</a>
+    {%- endif -%}
+    {%- if pub.arxiv_url -%}
+      <a class="action-pill" href="{{ pub.arxiv_url }}" target="_blank" rel="noopener">arXiv</a>
+    {%- endif -%}
+    {%- if pub.code_url -%}
+      <a class="action-pill action-pill--code" href="{{ pub.code_url }}" target="_blank" rel="noopener">Code</a>
+    {%- endif -%}
+    {%- if pub.bibtex -%}
+      <button type="button" class="action-pill action-pill--bib" onclick="toggleBibtex('bib-{{ pub.id }}-{{ prefix | default: 'main' }}')">BibTeX</button>
+    {%- endif -%}
+  </div>
+  {%- if pub.bibtex -%}
+  <div id="bib-{{ pub.id }}-{{ prefix | default: 'main' }}" class="bibtex-drawer" hidden>
+    <div class="bibtex-toolbar">
+      <span>BibTeX</span>
+      <button type="button" class="copy-bib-btn" onclick="copyBibtex(this)">Copy</button>
+    </div>
+    <pre><code>{{ pub.bibtex | strip | escape }}</code></pre>
+  </div>
+  {%- endif -%}
+</article>

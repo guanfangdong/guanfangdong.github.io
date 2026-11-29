@@ -1,0 +1,23 @@
+- name: "RePack-then-Refine"
+  tag: "ICML 2026 · Diffusion"
+  description: "Official implementation of RePack then Refine — efficient DiT training achieving 1.65 FID on ImageNet-1K in 64 epochs using compressed VFM latents and latent-guided refinement."
+  url: "https://github.com/guanfangdong/RePack-then-Refine"
+  language: "Python / PyTorch"
+
+- name: "LTS-UniverisalMOS"
+  tag: "IEEE TIP 2024 · Video Segmentation"
+  description: "Code, pretrained models, and demos for universal moving object segmentation via temporal distribution learning and spatial correlation."
+  url: "https://github.com/guanfangdong/LTS-UniverisalMOS"
+  language: "PyTorch / Jupyter"
+
+- name: "pytorch-frequency-regularization"
+  tag: "IEEE Access 2023 · Efficiency"
+  description: "Frequency-domain regularization for convolutional neural networks to reduce parameter redundancy while preserving accuracy."
+  url: "https://github.com/guanfangdong/pytorch-frequency-regularization"
+  language: "Python / PyTorch"
+
+- name: "FreqNet-Infer"
+  tag: "ACM MMAsia 2024 · Acceleration"
+  description: "Inference acceleration framework executing neural network computations in the frequency domain."
+  url: "https://github.com/guanfangdong/FreqNet-Infer"
+  language: "Python / PyTorch"

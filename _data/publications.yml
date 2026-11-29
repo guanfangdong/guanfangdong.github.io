@@ -1,0 +1,393 @@
+- id: dong2026repack
+  title: "RePack then Refine: Efficient Diffusion Transformers with Vision Foundation Models"
+  authors: "<strong>Guanfang Dong</strong>, Luke Schultz, Negar Hassanpour, and Chao Gao"
+  venue: "International Conference on Machine Learning (ICML)"
+  venue_short: "ICML 2026"
+  year: 2026
+  type: conference
+  selected: true
+  summary: "A three-stage DiT framework leveraging compressed Vision Foundation Model latents and latent-guided refinement, achieving 1.65 FID on ImageNet-1K in 64 epochs."
+  arxiv_url: "https://arxiv.org/abs/2512.12083"
+  code_url: "https://github.com/guanfangdong/RePack-then-Refine"
+  bibtex: |
+    @inproceedings{dong2026repack,
+      title={RePack then Refine: Efficient Diffusion Transformers with Vision Foundation Models},
+      author={Dong, Guanfang and Schultz, Luke and Hassanpour, Negar and Gao, Chao},
+      booktitle={International Conference on Machine Learning (ICML)},
+      year={2026}
+    }
+
+- id: zhao2026mcm
+  title: "Monte Carlo Marginalization: A Differentiable Method to Learn High-Dimensional Distributions"
+  authors: "Chenqiu Zhao&dagger;, <strong>Guanfang Dong</strong>&dagger;, and Anup Basu"
+  venue: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)"
+  venue_short: "IEEE TNNLS 2026"
+  year: 2026
+  type: journal
+  selected: true
+  summary: "Proposes a differentiable method to approximate intractable high-dimensional distributions via Monte-Carlo marginalization and kernel density estimation."
+  paper_url: "https://doi.org/10.1109/TNNLS.2026.3682991"
+  arxiv_url: "https://arxiv.org/abs/2308.06352"
+  bibtex: |
+    @article{zhao2026mcm,
+      title={Monte Carlo Marginalization: A Differentiable Method to Learn High-Dimensional Distributions},
+      author={Zhao, Chenqiu and Dong, Guanfang and Basu, Anup},
+      journal={IEEE Transactions on Neural Networks and Learning Systems},
+      year={2026},
+      doi={10.1109/TNNLS.2026.3682991}
+    }
+
+- id: xie2026maru
+  title: "MARU-MTL: A Mamba-Enhanced Multi-Task Learning Framework for Continuous Blood Pressure Estimation Using Radar Pulse Waves"
+  authors: "Jinke Xie, Juhua Huang, Chunming Xu, Hongtao Wan, Xuetao Zuo, and <strong>Guanfang Dong</strong>"
+  venue: "Bioengineering, 13(3), 320"
+  venue_short: "Bioengineering 2026"
+  year: 2026
+  type: journal
+  selected: false
+  summary: "A Mamba-enhanced multi-task learning framework for continuous non-invasive blood pressure estimation from radar pulse wave signals."
+  paper_url: "https://doi.org/10.3390/bioengineering13030320"
+  bibtex: |
+    @article{xie2026maru,
+      title={MARU-MTL: A Mamba-Enhanced Multi-Task Learning Framework for Continuous Blood Pressure Estimation Using Radar Pulse Waves},
+      author={Xie, Jinke and Huang, Juhua and Xu, Chunming and Wan, Hongtao and Zuo, Xuetao and Dong, Guanfang},
+      journal={Bioengineering},
+      volume={13},
+      number={3},
+      pages={320},
+      year={2026},
+      doi={10.3390/bioengineering13030320}
+    }
+
+- id: dong2025xai
+  title: "Medical Image Denoising via Explainable AI Feature Preserving Loss"
+  authors: "<strong>Guanfang Dong</strong> and Anup Basu"
+  venue: "4th International Conference on Smart Multimedia (ICSM), LNCS / Springer"
+  venue_short: "ICSM / LNCS"
+  year: 2025
+  type: conference
+  selected: false
+  summary: "Leverages gradient-based Explainable AI (XAI) to construct a feature-preserving loss that protects critical diagnostic details during medical image denoising."
+  paper_url: "https://doi.org/10.1007/978-3-031-82475-3_2"
+  arxiv_url: "https://arxiv.org/abs/2310.20101"
+  bibtex: |
+    @inproceedings{dong2025xai,
+      title={Medical Image Denoising via Explainable AI Feature Preserving Loss},
+      author={Dong, Guanfang and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      publisher={Springer},
+      year={2025},
+      doi={10.1007/978-3-031-82475-3_2}
+    }
+
+- id: tan2025affine
+  title: "Affine-Transformation-Invariant Image Classification by Differentiable Arithmetic Distribution Module"
+  authors: "Zijie Tan, <strong>Guanfang Dong</strong>, Chenqiu Zhao, and Anup Basu"
+  venue: "4th International Conference on Smart Multimedia (ICSM), LNCS / Springer"
+  venue_short: "ICSM / LNCS"
+  year: 2025
+  type: conference
+  selected: false
+  summary: "Introduces a differentiable arithmetic distribution module that improves CNN robustness to affine image transformations."
+  paper_url: "https://doi.org/10.1007/978-3-031-82475-3_6"
+  arxiv_url: "https://arxiv.org/abs/2309.00752"
+  bibtex: |
+    @inproceedings{tan2025affine,
+      title={Affine-Transformation-Invariant Image Classification by Differentiable Arithmetic Distribution Module},
+      author={Tan, Zijie and Dong, Guanfang and Zhao, Chenqiu and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      publisher={Springer},
+      year={2025},
+      doi={10.1007/978-3-031-82475-3_6}
+    }
+
+- id: dong2024lts
+  title: "Learning Temporal Distribution and Spatial Correlation Toward Universal Moving Object Segmentation"
+  authors: "<strong>Guanfang Dong</strong>&dagger;, Chenqiu Zhao&dagger;, Xichen Pan, and Anup Basu"
+  venue: "IEEE Transactions on Image Processing (TIP), 33, 2447–2461"
+  venue_short: "IEEE TIP 2024"
+  year: 2024
+  type: journal
+  selected: true
+  summary: "Scene-independent universal moving object segmentation combining temporal distribution modeling with spatial correlation learning."
+  paper_url: "https://doi.org/10.1109/TIP.2024.3378473"
+  arxiv_url: "https://arxiv.org/abs/2304.09949"
+  code_url: "https://github.com/guanfangdong/LTS-UniverisalMOS"
+  bibtex: |
+    @article{dong2024lts,
+      title={Learning Temporal Distribution and Spatial Correlation Toward Universal Moving Object Segmentation},
+      author={Dong, Guanfang and Zhao, Chenqiu and Pan, Xichen and Basu, Anup},
+      journal={IEEE Transactions on Image Processing},
+      volume={33},
+      pages={2447--2461},
+      year={2024},
+      doi={10.1109/TIP.2024.3378473}
+    }
+
+- id: zhao2024freqnet
+  title: "Accelerating Inference of Networks in the Frequency Domain"
+  authors: "Chenqiu Zhao, <strong>Guanfang Dong</strong>, and Anup Basu"
+  venue: "ACM International Conference on Multimedia in Asia (MMAsia)"
+  venue_short: "ACM MMAsia 2024"
+  year: 2024
+  type: conference
+  selected: true
+  summary: "Accelerates deep neural network inference by reformulating and executing network operations in the frequency domain."
+  paper_url: "https://doi.org/10.1145/3696409.3700171"
+  arxiv_url: "https://arxiv.org/abs/2410.04342"
+  code_url: "https://github.com/guanfangdong/FreqNet-Infer"
+  bibtex: |
+    @inproceedings{zhao2024freqnet,
+      title={Accelerating Inference of Networks in the Frequency Domain},
+      author={Zhao, Chenqiu and Dong, Guanfang and Basu, Anup},
+      booktitle={ACM International Conference on Multimedia in Asia (MMAsia)},
+      year={2024},
+      doi={10.1145/3696409.3700171}
+    }
+
+- id: dong2024deepclustering
+  title: "Deep Clustering via Distribution Learning"
+  authors: "<strong>Guanfang Dong</strong>, Zijie Tan, Chenqiu Zhao, and Anup Basu"
+  venue: "arXiv preprint arXiv:2408.03407"
+  venue_short: "arXiv 2024"
+  year: 2024
+  type: preprint
+  selected: false
+  summary: "Integrates Monte-Carlo Marginalization for Clustering into deep representation learning with theoretical convergence analysis."
+  arxiv_url: "https://arxiv.org/abs/2408.03407"
+  bibtex: |
+    @article{dong2024deepclustering,
+      title={Deep Clustering via Distribution Learning},
+      author={Dong, Guanfang and Tan, Zijie and Zhao, Chenqiu and Basu, Anup},
+      journal={arXiv preprint arXiv:2408.03407},
+      year={2024}
+    }
+
+- id: kaur2023review
+  title: "A Complete Review on Image Denoising Techniques for Medical Images"
+  authors: "Amandeep Kaur and <strong>Guanfang Dong</strong>"
+  venue: "Neural Processing Letters, 55(6), 7807–7850"
+  venue_short: "Neural Proc. Lett. 2023"
+  year: 2023
+  type: journal
+  selected: true
+  summary: "Comprehensive survey of classical and deep-learning medical image denoising techniques, noise models, and evaluation metrics."
+  paper_url: "https://doi.org/10.1007/s11063-023-11286-1"
+  bibtex: |
+    @article{kaur2023review,
+      title={A Complete Review on Image Denoising Techniques for Medical Images},
+      author={Kaur, Amandeep and Dong, Guanfang},
+      journal={Neural Processing Letters},
+      volume={55},
+      number={6},
+      pages={7807--7850},
+      year={2023},
+      doi={10.1007/s11063-023-11286-1}
+    }
+
+- id: zhao2023freqreg
+  title: "Frequency Regularization: Reducing Information Redundancy in Convolutional Neural Networks"
+  authors: "Chenqiu Zhao&dagger;, <strong>Guanfang Dong</strong>&dagger;, Shupei Zhang&dagger;, Zijie Tan, and Anup Basu"
+  venue: "IEEE Access, 11, 106793–106802"
+  venue_short: "IEEE Access 2023"
+  year: 2023
+  type: journal
+  selected: true
+  summary: "Reduces parameter redundancy in CNNs via frequency-domain regularization, achieving compact models while preserving accuracy."
+  paper_url: "https://doi.org/10.1109/ACCESS.2023.3320642"
+  arxiv_url: "https://arxiv.org/abs/2304.07973"
+  code_url: "https://github.com/guanfangdong/pytorch-frequency-regularization"
+  bibtex: |
+    @article{zhao2023freqreg,
+      title={Frequency Regularization: Reducing Information Redundancy in Convolutional Neural Networks},
+      author={Zhao, Chenqiu and Dong, Guanfang and Zhang, Shupei and Tan, Zijie and Basu, Anup},
+      journal={IEEE Access},
+      volume={11},
+      pages={106793--106802},
+      year={2023},
+      doi={10.1109/ACCESS.2023.3320642}
+    }
+
+- id: dong2023bridging
+  title: "Bridging Distribution Learning and Image Clustering in High-Dimensional Space"
+  authors: "<strong>Guanfang Dong</strong>&dagger;, Chenqiu Zhao&dagger;, and Anup Basu"
+  venue: "IEEE Virtual Conference on Communications (VCC)"
+  venue_short: "IEEE VCC 2023"
+  year: 2023
+  type: conference
+  selected: false
+  summary: "Connects explicit distribution learning with high-dimensional image clustering using autoencoders and Gaussian Mixture Models."
+  paper_url: "https://doi.org/10.1109/VCC60689.2023.10474783"
+  arxiv_url: "https://arxiv.org/abs/2308.15667"
+  code_url: "https://github.com/guanfangdong/Bridging-Distribution-Learning-and-Image-Clustering-in-High-dimensional-Space"
+  bibtex: |
+    @inproceedings{dong2023bridging,
+      title={Bridging Distribution Learning and Image Clustering in High-Dimensional Space},
+      author={Dong, Guanfang and Zhao, Chenqiu and Basu, Anup},
+      booktitle={IEEE Virtual Conference on Communications (VCC)},
+      year={2023},
+      doi={10.1109/VCC60689.2023.10474783}
+    }
+
+- id: zhao2023gmmgen
+  title: "Is Deep Learning Network Necessary for Image Generation?"
+  authors: "Chenqiu Zhao, <strong>Guanfang Dong</strong>, and Anup Basu"
+  venue: "arXiv preprint arXiv:2308.13612"
+  venue_short: "arXiv 2023"
+  year: 2023
+  type: preprint
+  selected: false
+  summary: "Investigates image generation via Gaussian Mixture Models and Monte-Carlo marginalization without deep neural network generators."
+  arxiv_url: "https://arxiv.org/abs/2308.13612"
+  bibtex: |
+    @article{zhao2023gmmgen,
+      title={Is Deep Learning Network Necessary for Image Generation?},
+      author={Zhao, Chenqiu and Dong, Guanfang and Basu, Anup},
+      journal={arXiv preprint arXiv:2308.13612},
+      year={2023}
+    }
+
+- id: kaur2022gradxcepunet
+  title: "GradXcepUNet: Explainable AI Based Medical Image Segmentation"
+  authors: "Amandeep Kaur, <strong>Guanfang Dong</strong>, and Anup Basu"
+  venue: "3rd International Conference on Smart Multimedia (ICSM), Springer, pp. 174–188"
+  venue_short: "ICSM 2022"
+  year: 2022
+  type: conference
+  selected: false
+  summary: "Combines U-Net segmentation with Xception and Grad-CAM explainability for transparent medical image segmentation."
+  paper_url: "https://doi.org/10.1007/978-3-031-22061-6_13"
+  bibtex: |
+    @inproceedings{kaur2022gradxcepunet,
+      title={GradXcepUNet: Explainable AI Based Medical Image Segmentation},
+      author={Kaur, Amandeep and Dong, Guanfang and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      pages={174--188},
+      publisher={Springer},
+      year={2022},
+      doi={10.1007/978-3-031-22061-6_13}
+    }
+
+- id: dong2022face
+  title: "Unsupervised Face Frontalization GAN Driven by 3D Rotation and Symmetric Filling"
+  authors: "<strong>Guanfang Dong</strong> and Anup Basu"
+  venue: "3rd International Conference on Smart Multimedia (ICSM), Springer, pp. 59–74"
+  venue_short: "ICSM 2022"
+  year: 2022
+  type: conference
+  selected: false
+  summary: "Self-supervised face frontalization pipeline combining 3D head rotation and symmetric filling with generative adversarial networks."
+  paper_url: "https://doi.org/10.1007/978-3-031-22061-6_5"
+  bibtex: |
+    @inproceedings{dong2022face,
+      title={Unsupervised Face Frontalization GAN Driven by 3D Rotation and Symmetric Filling},
+      author={Dong, Guanfang and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      pages={59--74},
+      publisher={Springer},
+      year={2022},
+      doi={10.1007/978-3-031-22061-6_5}
+    }
+
+- id: wang2022spgnet
+  title: "SPGNet: Spatial Projection Guided 3D Human Pose Estimation in Low Dimensional Space"
+  authors: "Zihan Wang, Ruimin Chen, Mengxuan Liu, <strong>Guanfang Dong</strong>, and Anup Basu"
+  venue: "3rd International Conference on Smart Multimedia (ICSM), Springer, pp. 41–55"
+  venue_short: "ICSM 2022"
+  year: 2022
+  type: conference
+  selected: false
+  summary: "Estimates 3D human pose using multi-dimensional spatial re-projection and kinematic constraints."
+  paper_url: "https://doi.org/10.1007/978-3-031-22061-6_4"
+  arxiv_url: "https://arxiv.org/abs/2206.01867"
+  bibtex: |
+    @inproceedings{wang2022spgnet,
+      title={SPGNet: Spatial Projection Guided 3D Human Pose Estimation in Low Dimensional Space},
+      author={Wang, Zihan and Chen, Ruimin and Liu, Mengxuan and Dong, Guanfang and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      pages={41--55},
+      publisher={Springer},
+      year={2022},
+      doi={10.1007/978-3-031-22061-6_4}
+    }
+
+- id: dong2022mocap
+  title: "MoCap Trajectory-Based Animation Synthesis and Perplexity Driven Compression"
+  authors: "<strong>Guanfang Dong</strong> and Anup Basu"
+  venue: "3rd International Conference on Smart Multimedia (ICSM), Springer, pp. 419–429"
+  venue_short: "ICSM 2022"
+  year: 2022
+  type: conference
+  selected: false
+  summary: "3D motion capture animation synthesis and perplexity-driven adaptive compression for ultra-low bitrate storage."
+  paper_url: "https://doi.org/10.1007/978-3-031-22061-6_31"
+  bibtex: |
+    @inproceedings{dong2022mocap,
+      title={MoCap Trajectory-Based Animation Synthesis and Perplexity Driven Compression},
+      author={Dong, Guanfang and Basu, Anup},
+      booktitle={Smart Multimedia (ICSM)},
+      pages={419--429},
+      publisher={Springer},
+      year={2022},
+      doi={10.1007/978-3-031-22061-6_31}
+    }
+
+- id: zhang2022perplexity
+  title: "Example Perplexity"
+  authors: "Nevin L. Zhang, Weiyan Xie, Zhi Lin, <strong>Guanfang Dong</strong>, Xiao-Hui Li, Caleb Chen Cao, and Yunpeng Wang"
+  venue: "arXiv preprint arXiv:2203.08813"
+  venue_short: "arXiv 2022"
+  year: 2022
+  type: preprint
+  selected: false
+  summary: "Studies example perplexity as a lens into model uncertainty, data difficulty, and generalization."
+  arxiv_url: "https://arxiv.org/abs/2203.08813"
+  bibtex: |
+    @article{zhang2022perplexity,
+      title={Example Perplexity},
+      author={Zhang, Nevin L. and Xie, Weiyan and Lin, Zhi and Dong, Guanfang and Li, Xiao-Hui and Cao, Caleb Chen and Wang, Yunpeng},
+      journal={arXiv preprint arXiv:2203.08813},
+      year={2022}
+    }
+
+- id: dong2021fdcnn
+  title: "Feature-Guided CNN for Denoising Images From Portable Ultrasound Devices"
+  authors: "<strong>Guanfang Dong</strong>, Yingnan Ma, and Anup Basu"
+  venue: "IEEE Access, 9, 28272–28281"
+  venue_short: "IEEE Access 2021"
+  year: 2021
+  type: journal
+  selected: true
+  summary: "Hierarchical feature-guided convolutional neural network (FDCNN) with feature masking to denoise portable ultrasound imagery."
+  paper_url: "https://doi.org/10.1109/ACCESS.2021.3059003"
+  bibtex: |
+    @article{dong2021fdcnn,
+      title={Feature-Guided CNN for Denoising Images From Portable Ultrasound Devices},
+      author={Dong, Guanfang and Ma, Yingnan and Basu, Anup},
+      journal={IEEE Access},
+      volume={9},
+      pages={28272--28281},
+      year={2021},
+      doi={10.1109/ACCESS.2021.3059003}
+    }
+
+- id: ma2020background
+  title: "Background Subtraction Based on Principal Motion for a Freely Moving Camera"
+  authors: "Yingnan Ma, <strong>Guanfang Dong</strong>, Chenqiu Zhao, Anup Basu, and Zhengjiang Wu"
+  venue: "2nd International Conference on Smart Multimedia (ICSM), Springer, pp. 67–78"
+  venue_short: "ICSM 2020"
+  year: 2020
+  type: conference
+  selected: false
+  summary: "Analyzes principal pixel motion via optical flow and RPCA for background subtraction in freely moving camera videos."
+  paper_url: "https://doi.org/10.1007/978-3-030-54407-2_6"
+  bibtex: |
+    @inproceedings{ma2020background,
+      title={Background Subtraction Based on Principal Motion for a Freely Moving Camera},
+      author={Ma, Yingnan and Dong, Guanfang and Zhao, Chenqiu and Basu, Anup and Wu, Zhengjiang},
+      booktitle={Smart Multimedia (ICSM)},
+      pages={67--78},
+      publisher={Springer},
+      year={2020},
+      doi={10.1007/978-3-030-54407-2_6}
+    }

@@ -1,37 +1,20 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
 title: Guanfang Dong
-title_short: G. Dong
+title_short: Guanfang Dong, Ph.D.
 email: guanfang@ualberta.ca
-description: >- # this means to ignore newlines until "baseurl:"
+description: >-
+  Researcher at Huawei Edmonton Research Centre · Ph.D. in Computing Science,
+  University of Alberta. Research on Diffusion Transformers, Distribution Learning,
+  Computer Vision, and Explainable AI.
+
+url: "https://guanfangdong.github.io"
+baseurl: ""
+
+github_username: guanfangdong
 linkedin_username: guanfang-dong-558638270
+scholar_url: "https://scholar.google.com/citations?user=r1jhMLEAAAAJ&hl=en&oi=ao"
+semantic_scholar_url: "https://www.semanticscholar.org/author/Guanfang-Dong/1845863345"
+orcid_id: "0000-0001-9300-2125"
 
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-#twitter_username: jekyllrb
-github_username:  guanfangdong
-# ascend_link: "Ascend-Research"
-
-# Build settings
-# We want to eventually pick a different theme like jekyll-theme-architect
 theme: minima
 plugins:
   - jekyll-feed
@@ -40,23 +23,3 @@ header_pages:
   - publications.markdown
   - education.markdown
   - academic.markdown
-
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/

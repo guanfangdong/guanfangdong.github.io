@@ -1,38 +1,86 @@
 ---
 layout: page
 title: Education
+subtitle: "Academic degrees, research focus, and foundational coursework."
 permalink: /Education/
-update: "Last Updated: 12/17/22"
+update: "Last Updated: Nov 2026"
 ---
 
-**PhD. Computing Science** Sep 2020 - Dec 2024 <br>
-Department of Computing Science, University of Alberta. <br>
-Grade: GPA: 4.0/4.0<br>
-During the first two years of my Ph.D. studies, I focused on research related to Explainable Artificial Intelligence (XAI). Subsequently, my research interest was captured by distribution learning, developed in our laboratory. I proposed many algorithms for explicit and implicit distribution learning, with corresponding papers published or in the process of being published in several highly reputable journals and conferences.
+<div class="timeline">
+  <div class="timeline-card">
+    <div class="timeline-top">
+      <h2 class="timeline-title">Ph.D. in Computing Science</h2>
+      <span class="timeline-period">Sep 2020 – 2025</span>
+    </div>
+    <p class="timeline-org">Department of Computing Science, University of Alberta · Edmonton, Canada</p>
+    <span class="timeline-meta">GPA: 4.0 / 4.0 · Advisor: Prof. Anup Basu</span>
+    <p class="timeline-desc">
+      Completed doctoral research at the Multimedia Research Centre. During the early stages of my Ph.D., I focused on Explainable Artificial Intelligence (XAI) for medical imaging. Subsequently, my research centered on explicit and differentiable distribution learning, frequency-domain neural networks, and universal moving object segmentation, with publications in <em>IEEE TNNLS</em>, <em>IEEE TIP</em>, <em>IEEE Access</em>, and <em>ICSM</em>.
+    </p>
+  </div>
 
-**MSc. Information Technology** Sep 2019 - Jun 2020 <br>
-School of Engineering, The Hong Kong University of Science and Technology. <br>
-Grade: GPA: 4.2/4.0 (0.2 is the bonus)<br>
-I pursued my master's degree at HKUST and was honored with the Top Student Award. During this period, I had research opportunities under the supervision of Prof. Long Quan and Prof. Nevin L. Zhang, respectively. The work conducted during these research periods has been published in patents.
+  <div class="timeline-card">
+    <div class="timeline-top">
+      <h2 class="timeline-title">M.Sc. in Information Technology</h2>
+      <span class="timeline-period">Sep 2019 – Jun 2020</span>
+    </div>
+    <p class="timeline-org">School of Engineering, The Hong Kong University of Science and Technology (HKUST) · Hong Kong</p>
+    <span class="timeline-meta">GPA: 4.2 / 4.0 · Top Student Award</span>
+    <p class="timeline-desc">
+      Awarded the Top Student Award. Conducted research under the supervision of Prof. Long Quan and Prof. Nevin L. Zhang, including research collaborations with Huawei Laboratories that resulted in patents and publications.
+    </p>
+  </div>
 
-**BSc. Computing Science** Sep 2014 - Apr 2019 <br>
-Department of Computing Science, University of Alberta. <br>
-Grade: GPA: 3.5/4.0<br>
-During my undergraduate studies, I didn't confine myself solely to the coursework but actively engaged in various independent game development projects, an area that greatly interested me. However, the time commitment required for development led to a relatively lower GPA during my undergraduate years. I led the development of four independent games and co-founded a studio-qualified company with friends. One of our games was honored with the title of Game of the Year by the University of Alberta. Despite not having a high GPA, the experiences in learning and development equipped me with a strong foundation in algorithms and mathematics, which have greatly benefited my future academic pursuits.
+  <div class="timeline-card">
+    <div class="timeline-top">
+      <h2 class="timeline-title">B.Sc. in Computing Science</h2>
+      <span class="timeline-period">Sep 2014 – Apr 2019</span>
+    </div>
+    <p class="timeline-org">Department of Computing Science, University of Alberta · Edmonton, Canada</p>
+    <span class="timeline-meta">GPA: 3.5 / 4.0 · Game of the Year Award (UAlberta)</span>
+    <p class="timeline-desc">
+      Led the development of four independent game projects and co-founded a studio-qualified team with peers, winning the University of Alberta Game of the Year award. Built a strong engineering and mathematical foundation in algorithms, graphics, and machine learning.
+    </p>
+  </div>
+</div>
 
-### Key Courses Taken
+<section class="section-block">
+  <div class="section-header">
+    <h2 class="section-title">Key Courses &amp; Research Topics</h2>
+  </div>
 
-**Mathematics**<br>
-Linear Algebra, Elementary Calculus I, Elementary Calculus II, Intermediate Calculus I, Intermediate Calculus II, Graph Theory, Theory of Interest
+  <h3>Computer Science &amp; AI</h3>
+  <div class="tag-cloud">
+    <span class="skill-tag">Machine Learning</span>
+    <span class="skill-tag">Reinforcement Learning</span>
+    <span class="skill-tag">Visual Recognition</span>
+    <span class="skill-tag">Computer Graphics</span>
+    <span class="skill-tag">Multimedia</span>
+    <span class="skill-tag">Algorithms &amp; Synthesis</span>
+    <span class="skill-tag">Data Mining</span>
+    <span class="skill-tag">Intelligent Systems</span>
+    <span class="skill-tag">Introduction to Big Data</span>
+    <span class="skill-tag">Operating Systems</span>
+    <span class="skill-tag">Software Engineering</span>
+    <span class="skill-tag">Cryptography &amp; Security</span>
+    <span class="skill-tag">Game Theory &amp; Design</span>
+    <span class="skill-tag">Formal Systems &amp; Logic</span>
+  </div>
 
-**Computer Science**<br>
-Algorithms, Formal Systems & Logic, Introduction to Software Engineering, Reinforcement Learning, Game Design, Non-Procedural Programming Languages, Operating Systems, Visual Recognition, Game Theory, Multimedia, Independent Game Design, Algorithm Synthesis, Data Mining, Machine Learning, Cryptography and Security, Computer Graphics, Intelligent Systems, Introduction to Big Data
+  <h3>Mathematics &amp; Statistics</h3>
+  <div class="tag-cloud">
+    <span class="skill-tag">Linear Algebra</span>
+    <span class="skill-tag">Calculus I–IV</span>
+    <span class="skill-tag">Graph Theory</span>
+    <span class="skill-tag">Applied Statistics</span>
+    <span class="skill-tag">Advanced Applied Statistics</span>
+  </div>
 
-**Statistics**<br>
-Introduction to Applied Statistics, Advanced Applied Statistics
-
-**English**<br>
-English for Academic Purposes, Literary Analysis, Exploring Writing
-
-**Thesis Research**<br>
-3D Modeling from Ultrasound Images, Program Synthesis in XAI, Ongoing Thesis Research
+  <h3>Thesis &amp; Graduate Research</h3>
+  <div class="tag-cloud">
+    <span class="skill-tag">Distribution Learning</span>
+    <span class="skill-tag">Explainable AI (XAI)</span>
+    <span class="skill-tag">3D Modeling from Ultrasound Images</span>
+    <span class="skill-tag">Program Synthesis in XAI</span>
+  </div>
+</section>

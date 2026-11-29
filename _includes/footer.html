@@ -1,35 +1,35 @@
 <footer class="site-footer h-card">
   <data class="u-url" href="{{ "/" | relative_url }}"></data>
-
-  <div class="wrapper">
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1" align="left">
-        <ul class="contact-list">
-          <li class="p-name">
-            {%- if site.title_short -%}
-              {{site.title_short | escape }}
-            {%- else if site.author -%}
-              {{ site.author | escape }}
-            {%- else -%}
-              {{ site.title | escape }}
-            {%- endif -%}
-            </li>
-            {%- if site.email -%}
-            <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-            {%- endif -%}
-        </ul>
-      </div>
-
-      <div class="footer-col footer-col-2" align="center" style="width: 200px">
-        {%- include social.html -%}
-      </div>
-
-      <div class="footer-col footer-col-3" align="right" style="width: 260px">
-        <p>{{- page.update | escape -}}</p>
-      </div>
+  <div class="wrapper footer-inner">
+    <div class="footer-left">
+      <p class="footer-name">{{ site.title_short | default: site.title | escape }}</p>
+      <p class="footer-affiliation">Researcher, Huawei Edmonton Research Centre · Ph.D., University of Alberta</p>
+      {%- if site.email -%}
+      <p class="footer-email"><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      {%- endif -%}
     </div>
 
+    <div class="footer-right">
+      <div class="footer-links">
+        {%- if site.scholar_url -%}
+        <a href="{{ site.scholar_url }}" target="_blank" rel="noopener">Google Scholar</a>
+        {%- endif -%}
+        {%- if site.semantic_scholar_url -%}
+        <a href="{{ site.semantic_scholar_url }}" target="_blank" rel="noopener">Semantic Scholar</a>
+        {%- endif -%}
+        {%- if site.orcid_id -%}
+        <a href="https://orcid.org/{{ site.orcid_id }}" target="_blank" rel="noopener">ORCID</a>
+        {%- endif -%}
+        {%- if site.github_username -%}
+        <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+        {%- endif -%}
+        {%- if site.linkedin_username -%}
+        <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">LinkedIn</a>
+        {%- endif -%}
+      </div>
+      {%- if page.update -%}
+      <p class="footer-updated">{{ page.update | escape }}</p>
+      {%- endif -%}
+    </div>
   </div>
-
 </footer>
