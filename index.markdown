@@ -16,6 +16,9 @@ update: "Last Updated: Nov 2026"
     <p class="hero-focus">
       Research Focus: Efficient Diffusion Transformers · Distribution Learning · Computer Vision · Explainable &amp; Medical AI
     </p>
+    <p class="hero-sub">
+      Google Scholar: <strong>410</strong> Citations · h-index <strong>9</strong> · i10-index <strong>8</strong>
+    </p>
     <div class="hero-links">
       <a class="social-pill social-pill--primary" href="mailto:{{ site.email }}">Email</a>
       <a class="social-pill" href="{{ site.scholar_url }}" target="_blank" rel="noopener">Google Scholar</a>

@@ -15,7 +15,7 @@ update: "Last Updated: Nov 2026"
     <p class="timeline-org">Department of Computing Science, University of Alberta · Edmonton, Canada</p>
     <span class="timeline-meta">GPA: 4.0 / 4.0 · Advisor: Prof. Anup Basu</span>
     <p class="timeline-desc">
-      Completed doctoral research at the Multimedia Research Centre. During the early stages of my Ph.D., I focused on Explainable Artificial Intelligence (XAI) for medical imaging. Subsequently, my research centered on explicit and differentiable distribution learning, frequency-domain neural networks, and universal moving object segmentation, with publications in <em>IEEE TNNLS</em>, <em>IEEE TIP</em>, <em>IEEE Access</em>, and <em>ICSM</em>.
+      Completed doctoral research at the Multimedia Research Centre. Thesis: <em>"Leveraging Explainability, Distribution Learning, and Frequency Regularization in Multimedia Applications"</em> (2025). During the early stages of my Ph.D., I focused on Explainable Artificial Intelligence (XAI) for medical imaging, and subsequently on explicit and differentiable distribution learning, frequency-domain neural networks, and universal moving object segmentation, with publications in <em>IEEE TNNLS</em>, <em>IEEE TIP</em>, <em>IEEE Access</em>, and <em>ICSM</em>.
     </p>
   </div>
 
@@ -78,8 +78,7 @@ update: "Last Updated: Nov 2026"
 
   <h3>Thesis &amp; Graduate Research</h3>
   <div class="tag-cloud">
-    <span class="skill-tag">Distribution Learning</span>
-    <span class="skill-tag">Explainable AI (XAI)</span>
+    <span class="skill-tag">Ph.D. Thesis: Explainability, Distribution Learning &amp; Frequency Regularization (2025)</span>
     <span class="skill-tag">3D Modeling from Ultrasound Images</span>
     <span class="skill-tag">Program Synthesis in XAI</span>
   </div>

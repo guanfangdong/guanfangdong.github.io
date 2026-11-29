@@ -1,7 +1,7 @@
 - id: dong2026repack
   title: "RePack then Refine: Efficient Diffusion Transformers with Vision Foundation Models"
   authors: "<strong>Guanfang Dong</strong>, Luke Schultz, Negar Hassanpour, and Chao Gao"
-  venue: "International Conference on Machine Learning (ICML)"
+  venue: "Forty-third International Conference on Machine Learning (ICML)"
   venue_short: "ICML 2026"
   year: 2026
   type: conference
@@ -127,7 +127,7 @@
 - id: zhao2024freqnet
   title: "Accelerating Inference of Networks in the Frequency Domain"
   authors: "Chenqiu Zhao, <strong>Guanfang Dong</strong>, and Anup Basu"
-  venue: "ACM International Conference on Multimedia in Asia (MMAsia)"
+  venue: "Proceedings of the 6th ACM International Conference on Multimedia in Asia (MMAsia), pp. 1–7"
   venue_short: "ACM MMAsia 2024"
   year: 2024
   type: conference
@@ -211,7 +211,7 @@
 - id: dong2023bridging
   title: "Bridging Distribution Learning and Image Clustering in High-Dimensional Space"
   authors: "<strong>Guanfang Dong</strong>&dagger;, Chenqiu Zhao&dagger;, and Anup Basu"
-  venue: "IEEE Virtual Conference on Communications (VCC)"
+  venue: "2023 IEEE Virtual Conference on Communications (VCC), pp. 329–334"
   venue_short: "IEEE VCC 2023"
   year: 2023
   type: conference
@@ -369,6 +369,24 @@
       pages={28272--28281},
       year={2021},
       doi={10.1109/ACCESS.2021.3059003}
+    }
+
+- id: chen2021motion
+  title: "Real-time Street Human Motion Capture"
+  authors: "Yanquan Chen, Fei Yang, Tianyu Lang, <strong>Guanfang Dong</strong>, and Anup Basu"
+  venue: "arXiv preprint arXiv:2112.11543"
+  venue_short: "arXiv 2021"
+  year: 2021
+  type: preprint
+  selected: false
+  summary: "Real-time monocular human motion capture system for street scenes developed with student researchers."
+  arxiv_url: "https://arxiv.org/abs/2112.11543"
+  bibtex: |
+    @article{chen2021motion,
+      title={Real-time Street Human Motion Capture},
+      author={Chen, Yanquan and Yang, Fei and Lang, Tianyu and Dong, Guanfang and Basu, Anup},
+      journal={arXiv preprint arXiv:2112.11543},
+      year={2021}
     }
 
 - id: ma2020background
